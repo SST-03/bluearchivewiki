@@ -1,0 +1,5 @@
+{% raw %}{{SNSList{% endraw %}
+{% for data in SNSWikitexts -%}
+|{{ data }}
+{% endfor %}
+{% raw %}}}{% endraw %}

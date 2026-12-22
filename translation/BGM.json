@@ -993,7 +993,7 @@
         {
             "Id": 175,
             "ArtistEn": "Aiobahn",
-            "ArtistNote":"[https://twitter.com/aiobahn/status/1716289418137616422]",
+            "ArtistNote": "[https://twitter.com/aiobahn/status/1716289418137616422]",
             "ArtistTrack": 0,
             "NameEn": "HIGH-VELOCITY"
         },
@@ -1016,16 +1016,16 @@
             "NameEn": "Tsukikage"
         },
         {
-            "Id": 180,
-            "ArtistEn": "Mitsukiyo",
-            "ArtistTrack": 0,
-            "NameEn": "彩りキャンバス"
-        },
-        {
             "Id": 179,
             "ArtistEn": "Mitsukiyo, Hina (CV: Hirohashi Ryō)",
             "ArtistTrack": 0,
             "NameEn": "夢路の花"
+        },
+        {
+            "Id": 180,
+            "ArtistEn": "Mitsukiyo",
+            "ArtistTrack": 0,
+            "NameEn": "彩りキャンバス"
         },
         {
             "Id": 181,
@@ -1098,7 +1098,7 @@
         {
             "Id": 194,
             "ArtistEn": "7mai",
-            "ArtistNote":"[https://twitter.com/7657mai/status/1815044472692191294]",
+            "ArtistNote": "[https://twitter.com/7657mai/status/1815044472692191294]",
             "ArtistTrack": 0,
             "NameEn": "Ridiculous"
         },
@@ -1205,7 +1205,7 @@
             "ArtistTrack": 0,
             "NameEn": "OHAYOU Daily morning"
         },
-                {
+        {
             "Id": 215,
             "ArtistEn": "Nor",
             "ArtistTrack": 0,
@@ -1253,7 +1253,7 @@
             "ArtistTrack": 0,
             "NameEn": "Candy Step"
         },
-                {
+        {
             "Id": 223,
             "ArtistEn": "Ariuei",
             "ArtistTrack": 0,
@@ -1409,7 +1409,7 @@
             "ArtistTrack": 0,
             "NameEn": "WE'RE CCC"
         },
-         {
+        {
             "Id": 254,
             "ArtistEn": "",
             "ArtistTrack": 0,
@@ -1525,6 +1525,12 @@
             "NameEn": "Driving 2 U"
         },
         {
+            "Id": 300,
+            "ArtistEn": "KARUT",
+            "ArtistTrack": 0,
+            "NameEn": "Floating Floatie"
+        },
+        {
             "Id": 302,
             "ArtistEn": "KARUT",
             "ArtistTrack": 0,
@@ -1565,6 +1571,18 @@
             "ArtistEn": "KARUT",
             "ArtistTrack": 0,
             "NameEn": "Redacted Rhapsody No.1"
+        },
+        {
+            "Id": 321,
+            "ArtistEn": "EmoCosine",
+            "ArtistTrack": 0,
+            "NameEn": "Fox Dens"
+        },
+        {
+            "Id": 322,
+            "ArtistEn": "",
+            "ArtistTrack": 0,
+            "NameEn": "Jimejime Sururu"
         },
         {
             "Id": 323,
@@ -1649,6 +1667,42 @@
             "ArtistEn": "Mitsukiyo",
             "ArtistTrack": 0,
             "NameEn": "A Honey Oriental Yogurt"
+        },
+        {
+            "Id": 350,
+            "ArtistEn": "EmoCosine",
+            "ArtistTrack": 0,
+            "NameEn": ""
+        },
+        {
+            "Id": 357,
+            "ArtistEn": "KARUT",
+            "ArtistTrack": 0,
+            "NameEn": "Gehenna Anthem (Satsuki Arrange)"
+        },
+        {
+            "Id": 358,
+            "ArtistEn": "KARUT",
+            "ArtistTrack": 0,
+            "NameEn": "Rosa Plateada"
+        },
+        {
+            "Id": 359,
+            "ArtistEn": "EmoCosine",
+            "ArtistTrack": 0,
+            "NameEn": ""
+        },
+        {
+            "Id": 360,
+            "ArtistEn": "EmoCosine",
+            "ArtistTrack": 0,
+            "NameEn": ""
+        },
+        {
+            "Id": 375,
+            "ArtistEn": "KARUT",
+            "ArtistTrack": 0,
+            "NameEn": ""
         },
         {
             "Id": 10004,
