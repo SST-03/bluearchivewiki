@@ -1155,13 +1155,6 @@
             "Jp": "百鬼夜行へ修学旅行にやって来たゲヘナの生徒たち。そして、何の準備もなくゲヘナ生たちを迎えることになったお祭り運営委員会！彼女たちは果たして、やんちゃなゲヘナの生徒たちを無事ガイドすることができるのでしょうか？",
             "En": "Gehenna students are visiting Hyakkiyako on a school trip. And the festival management committee is caught entirely unprepared! Will they be able to safely guide the mischievous Gehenna students?"
         },
-
-        {
-            "Key": 1011309388,
-            "Kr": "샬레 총결산 with 총학생회에 대한 기록입니다.",
-            "Jp": "シャーレの総決算with連邦生徒会についての記録です。",
-            "En": "SCHALE Settlement Task with General Student Council"
-        },
         {
             "Key": 3967419098,
             "Kr": "이벤트 미션",
@@ -5880,6 +5873,96 @@
             "Kr": "{0} 스테이지에서 Score {1}점 이상 달성",
             "Jp": "{0}ステージでScore{1}ポイント以上を達成",
             "En": "Achieve a score of {1} or more on stage {0}"
+        },
+        {
+            "Key": 1800205096,
+            "Kr": "DIVE into OCEAN!",
+            "Jp": "DIVE into OCEAN！",
+            "En": "DIVE into OCEAN!"
+        },
+        {
+            "Key": 418745514,
+            "Kr": "Dive into OCEAN!",
+            "Jp": "Dive into OCEAN！",
+            "En": "Dive into OCEAN!"
+        },
+        {
+            "Key": 76319451,
+            "Kr": "비싼 다이빙 장비를 유지하느라 만성적인 재정난에 시달리던 다이빙부. 그런 그들에게 어느 날 솔깃한 보물 인양 의뢰가 들어온다. 하지만 보물이 숨겨져 있다는 장소에서 다이빙부를 기다리고 있었던 건, 악명 높은 해적 <조수의 교룡>의 선단이었는데……",
+            "Jp": "装備を維持するために慢性的な資金不足に苦しんでいたダイビング部。追い打ちをかけるようにして爆発事故を起こしてしまい、莫大な借金を抱えることに……ダイビング部は廃部の危機を回避できるのでしょうか？",
+            "En": "The Diving Club had been suffering from a chronic lack of funding to maintain its equipment. To make matters worse, an explosion accident left them with a massive debt... Can the Diving Club avoid being disbanded?"
+        },
+        {
+            "Key": 1706165728,
+            "Kr": "해마",
+            "Jp": "タツノオトシゴ",
+            "En": "Seahorse"
+        },
+        {
+            "Key": 3419250072,
+            "Kr": "해조류",
+            "Jp": "海藻",
+            "En": "Seaweed"
+        },
+        {
+            "Key": 1154774661,
+            "Kr": "성게",
+            "Jp": "ウニ",
+            "En": "Sea Urchin"
+        },
+        {
+            "Key": 2967136674,
+            "Kr": "갯민숭달팽이",
+            "Jp": "ウミウシ",
+            "En": "Sea Slug"
+        },
+        {
+            "Key": 4096976917,
+            "Kr": "불가사리",
+            "Jp": "ヒトデ",
+            "En": "Starfish"
+        },
+        {
+            "Key": 1519558857,
+            "Kr": "소라껍데기",
+            "Jp": "巻貝",
+            "En": "Seashell"
+        },
+        {
+            "Key": 3748665609,
+            "Kr": "거북이 등껍질",
+            "Jp": "亀の甲羅",
+            "En": "Turtle Shell"
+        },
+        {
+            "Key": 1744582775,
+            "Kr": "It’s our Engine! ~183호를 탈출하라!~",
+            "Jp": "It’s our Engine!　～183号を脱出せよ！～",
+            "En": "It's our Engine! ～Escape from No. 183!～"
+        },
+        {
+            "Key": 3771863442,
+            "Kr": "It’s our Engine! ~183호를 탈출하라!~",
+            "Jp": "It’s our Engine!　～183号を脱出せよ！～",
+            "En": "It's our Engine! ～Escape from No. 183!～"
+        },
+        {
+            "Key": 1293972984,
+            "Kr": "징계반 탈출을 위해 전차를 만들어 레이싱 대회에 나가려는 183호. 역경을 딛고 무사히 완성할 수 있을까요?",
+            "Jp": "ゲヘナカップで優勝し、その栄誉でチェリノからの恩赦を勝ち取ろうと考えた183号特別クラスの生徒たち。数々の困難を乗り越え、まずは予選に出場できるでしょうか？",
+            "En": "The students of Special Class No. 183 plan to win the Gehenna Cup and use the glory of victory to secure a pardon from Cherino. Can they overcome the many obstacles in their path and make it to the qualifiers?"
+        },
+        {
+            "Key": 2970708860,
+            "Kr": "쁘리벳 워크 랭크 {0} 달성",
+            "Jp": "プリヴェートワークのランク{0}を達成",
+            "En": "Achieve Part-time Job Rank {0}"
+        },
+        {
+            "Key": 3988342025,
+            "Kr": "No.1 ~ No.7 미션 모두 완료",
+            "Jp": "No.1〜No.7のミッションを全てクリア",
+            "En": "Clear missions No.1 ~ No.7"
         }
 
                         

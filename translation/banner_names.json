@@ -1894,6 +1894,18 @@
         "NameEnGlobalRerun": "",
         "Notes": ""
     },
+    "Wakamo,Hoshino (Swimsuit),Mika": {
+        "Characters": [
+            "Wakamo",
+            "Hoshino (Swimsuit)",
+            "Mika"
+        ],
+        "NameJp": "",
+        "NameEn": "",
+        "NameEnGlobal": "",
+        "NameEnGlobalRerun": "",
+        "Notes": "selectable rate-up character, students removed from Anniversary pool"
+    },
     "Rio (Battle)": {
         "Characters": [
             "Rio (Battle)"
@@ -2093,18 +2105,6 @@
         "NameEnGlobalRerun": "",
         "Notes": ""
     },
-    "Wakamo,Hoshino (Swimsuit),Mika": {
-        "Characters": [
-            "Wakamo",
-            "Hoshino (Swimsuit)",
-            "Mika"
-        ],
-        "NameJp": "",
-        "NameEn": "",
-        "NameEnGlobal": "",
-        "NameEnGlobalRerun": "",
-        "Notes": "selectable rate-up character, students removed from Anniversary pool"
-    },
     "Wakamo,Hoshino (Swimsuit),Mika,Hanako (Swimsuit),Hina (Dress)": {
         "Characters": [
             "Wakamo",
@@ -2154,6 +2154,56 @@
             "Ibuki (Swimsuit)"
         ],
         "NameJp": "夏の息吹は輝いて！",
+        "NameEn": "",
+        "NameEnGlobal": "",
+        "NameEnGlobalRerun": "",
+        "Notes": ""
+    },
+    "Kokoro": {
+        "Characters": [
+            "Kokoro"
+        ],
+        "NameJp": "Under 50 bar 計器を契機に",
+        "NameEn": "",
+        "NameEnGlobal": "",
+        "NameEnGlobalRerun": "",
+        "Notes": ""
+    },
+    "Kotone": {
+        "Characters": [
+            "Kotone"
+        ],
+        "NameJp": "Over 20 kHz 調べを標に",
+        "NameEn": "",
+        "NameEnGlobal": "",
+        "NameEnGlobalRerun": "",
+        "Notes": ""
+    },
+    "Kasumi (Swimsuit)": {
+        "Characters": [
+            "Kasumi (Swimsuit)"
+        ],
+        "NameJp": "そして夏は爆破で終わる！",
+        "NameEn": "",
+        "NameEnGlobal": "",
+        "NameEnGlobalRerun": "",
+        "Notes": ""
+    },
+    "Anna": {
+        "Characters": [
+            "Anna"
+        ],
+        "NameJp": "グラファイトの輝き！ブレーンバスター！",
+        "NameEn": "",
+        "NameEnGlobal": "",
+        "NameEnGlobalRerun": "",
+        "Notes": ""
+    },
+    "Erina": {
+        "Characters": [
+            "Erina"
+        ],
+        "NameJp": "化学の力だ！ダイヤモンドカッター！",
         "NameEn": "",
         "NameEnGlobal": "",
         "NameEnGlobalRerun": "",
