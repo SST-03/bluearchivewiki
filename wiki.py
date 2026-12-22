@@ -4,7 +4,7 @@ from pywikiapi import Site, ApiError
 import wikitextparser as wtp
 import re
 
-WIKI_API = 'https://bluearchive.wiki/w/api.php'
+WIKI_API = 'https://zh.bluearchive.wiki/w/api.php'
 
 site = None
 stored_auth = [None, None]
